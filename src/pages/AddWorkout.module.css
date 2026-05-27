@@ -1,0 +1,129 @@
+.startPanel {
+  background-color: var(--panel-bg);
+  border: 2px solid var(--border-color);
+  padding: 3rem;
+  text-align: center;
+  box-shadow: 6px 6px 0px #000;
+}
+
+.mainBtn {
+  background-color: var(--accent-color);
+  color: white;
+  border: none;
+  padding: 1rem 2rem;
+  font-size: 1.2rem;
+  text-transform: uppercase;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 4px 4px 0px #000;
+}
+
+.sessionPanel {
+  background-color: var(--panel-bg);
+  border: 2px solid var(--border-color);
+  padding: 1.5rem;
+  box-shadow: 6px 6px 0px #000;
+}
+
+.controls {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 2rem;
+  padding-bottom: 1rem;
+  border-bottom: 2px solid var(--border-color);
+}
+
+.select {
+  flex: 1;
+  padding: 0.5rem;
+  background: #222;
+  color: white;
+  border: 1px solid var(--border-color);
+}
+
+.addExBtn {
+  background-color: #444;
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+}
+
+.exerciseLog {
+  margin-bottom: 2rem;
+  padding: 1rem;
+  border: 1px solid #444;
+  background-color: #1a1a1a;
+}
+
+.exerciseLog h4 {
+  margin: 0 0 1rem 0;
+  color: var(--accent-color);
+  text-transform: uppercase;
+}
+
+.setInputs {
+  display: flex;
+  gap: 0.8rem;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.setInputs input {
+  width: 60px;
+  padding: 0.3rem;
+  background: #222;
+  color: white;
+  border: 1px solid #555;
+}
+
+.addSetBtn {
+  background: none;
+  border: 1px solid var(--accent-color);
+  color: var(--accent-color);
+  padding: 0.3rem 1rem;
+  cursor: pointer;
+}
+
+.setsDisplay {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.setsDisplay li {
+  background: #333;
+  padding: 0.3rem 0.6rem;
+  font-size: 0.8rem;
+}
+
+.sessionFooter {
+  display: flex;
+  gap: 1rem;
+  margin-top: 2rem;
+  border-top: 2px solid var(--border-color);
+  padding-top: 1.5rem;
+}
+
+.saveBtn {
+  flex: 2;
+  background-color: var(--accent-color);
+  color: white;
+  border: none;
+  padding: 1rem;
+  text-transform: uppercase;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.cancelBtn {
+  flex: 1;
+  background-color: #444;
+  color: #888;
+  border: none;
+  padding: 1rem;
+  text-transform: uppercase;
+  cursor: pointer;
+}
