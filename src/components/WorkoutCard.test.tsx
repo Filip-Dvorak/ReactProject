@@ -1,8 +1,8 @@
 import { render, screen } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { describe, it, expect, vi } from 'vitest';
-import WorkoutCard from './WorkoutCard';
 import type { WorkoutSession } from '../types/workout.types';
+import { WorkoutCard } from './WorkoutCard';
 
 const session: WorkoutSession = {
   id: 'abc123',

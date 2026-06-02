@@ -1,5 +1,5 @@
+import { WorkoutCard } from "../components/WorkoutCard";
 import { useWorkoutContext } from "../context/WorkoutContext";
-import WorkoutCard from "../components/WorkoutCard";
 
 const Dashboard = () => {
   const { sessions, removeSession } = useWorkoutContext();

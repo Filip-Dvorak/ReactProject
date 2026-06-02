@@ -3,6 +3,7 @@ import { fetchExerciseById } from "../api/exercises";
 import { useExercises } from "../hooks/useExercises";
 import { useWorkoutContext } from "../context/WorkoutContext";
 import styles from "./ExerciseLibrary.module.css";
+import { SavedExercises } from "../components/SavedExercises";
 
 const ExerciseLibrary = () => {
   const [searchTerm, setSearchTerm] = useState("");
@@ -102,18 +103,7 @@ const ExerciseLibrary = () => {
         </div>
       )}
 
-      <h3>My Saved Exercises</h3>
-      <div className={styles.libraryGrid}>
-        {library.map(ex => (
-          <div key={ex.id} className={styles.libraryCard}>
-            <h4>{ex.name}</h4>
-            <div className={styles.cardActions}>
-              <button onClick={() => handlePreview(ex)} className={styles.previewBtn}>Preview</button>
-              <button onClick={() => removeFromLibrary(ex.id)} className={styles.removeBtn}>Remove</button>
-            </div>
-          </div>
-        ))}
-      </div>
+      <SavedExercises library={library} onPreview={handlePreview} onRemove={removeFromLibrary} />
     </div>
   );
 };

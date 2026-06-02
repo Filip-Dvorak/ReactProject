@@ -7,7 +7,7 @@ interface Props {
   onDelete: (id: string) => void;
 }
 
-const WorkoutCard = ({ session, onDelete }: Props) => {
+export function WorkoutCard({ session, onDelete }: Props) {
   return (
     <div className={styles.card}>
       <div className={styles.header}>
@@ -36,6 +36,4 @@ const WorkoutCard = ({ session, onDelete }: Props) => {
       </div>
     </div>
   );
-};
-
-export default WorkoutCard;
+}
