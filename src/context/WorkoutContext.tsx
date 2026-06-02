@@ -25,16 +25,25 @@ interface WorkoutContextValue {
 const WorkoutContext = createContext<WorkoutContextValue | undefined>(undefined);
 
 export function WorkoutProvider({ children }: { children: ReactNode }) {
-  const [sessions, setSessions] = useState<WorkoutSession[]>([]);
-  const [library, setLibrary] = useState<Exercise[]>([]);
-  const [currentSession, setCurrentSession] = useState<WorkoutSession | null>(null);
+  const [sessions, setSessions] = useState<WorkoutSession[]>(() => {
+    try {
+      const saved = localStorage.getItem("gym-sessions");
+      return saved ? JSON.parse(saved) : [];
+    } catch {
+      return [];
+    }
+  });
 
-  useEffect(() => {
-    const savedSessions = localStorage.getItem("gym-sessions");
-    const savedLibrary = localStorage.getItem("gym-library");
-    if (savedSessions) setSessions(JSON.parse(savedSessions));
-    if (savedLibrary) setLibrary(JSON.parse(savedLibrary));
-  }, []);
+  const [library, setLibrary] = useState<Exercise[]>(() => {
+    try {
+      const saved = localStorage.getItem("gym-library");
+      return saved ? JSON.parse(saved) : [];
+    } catch {
+      return [];
+    }
+  });
+
+  const [currentSession, setCurrentSession] = useState<WorkoutSession | null>(null);
 
   useEffect(() => {
     localStorage.setItem("gym-sessions", JSON.stringify(sessions));
